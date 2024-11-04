@@ -9,7 +9,8 @@ Partners have the option of utilizing a Partner Tier 2 sandbox environment OR th
 
  -  After BPP is installed, ensure that one user is assigned the BPP Admin role, and the Dataflows maker role.  For more information, see [Assigning roles in the Power Platform](https://learn.microsoft.com/en-us/power-platform/admin/assign-security-roles)
  -  After installing BPP, install the BPP add-in.  [Install Excel Add-in](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/install-excel-add)
- - Install Power BI desktop and ensure user has a Power BI pro license
+ 
+Install Power BI desktop and ensure user has a Power BI pro license
  
 
 **Recommended but not required**:  [Install Business performance analytics](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-analytics/install-bpa)
