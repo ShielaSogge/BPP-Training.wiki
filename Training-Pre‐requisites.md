@@ -2,7 +2,7 @@ In order to fully participate in the Business performance planning Partner Enabl
 
 - [Install Business performance planning](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/bpp-app-install#install-the-app)
 - [Install Business performance planning Excel Add-in](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/install-excel-add)
-- [Install Power BI desktop] (https://www.microsoft.com/en-us/download/details.aspx?id=58494&msockid=377edd4640626e3813bdcc53411d6f96)
+- [Install Power BI desktop](https://www.microsoft.com/en-us/download/details.aspx?id=58494&msockid=377edd4640626e3813bdcc53411d6f96)
 - [Install Business performance analytics](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-analytics/install-bpa)  **not required, but recommended
 
 Additional details:
