@@ -3,7 +3,13 @@ In order to fully participate in the Business performance planning Partner Enabl
 
 Partners have the option of utilizing a Partner Tier 2 sandbox environment OR they may utilize a Fabric** trial license with Power BI.  Using a Partner Tier 2 sandbox environment is encouraged for this training, as we will walk through moving data from Finance to BPP via dataflows.
 
+**The Finance premium license is part of the Parter Tier 2 sandbox environment.  You will need to assign the premium license to the user in the Microsoft 365 Admin Center**
+
 **Note:  A fabric trial license is only good for 5 weeks, so please consider the timing of the training class when signing up for the trial.  A Power BI trial instance can be used but a Power BI Pro license is preferred. 
 
  -  After BPP is installed, ensure that one user is assigned the BPP Admin role, and the Dataflows maker role.  For more information, see [Assigning roles in the Power Platform](https://learn.microsoft.com/en-us/power-platform/admin/assign-security-roles)
  -  After installing BPP, install the BPP add-in.  [Install Excel Add-in](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/install-excel-add)
+ - Install Power BI desktop and ensure user has a Power BI pro license
+ 
+
+**Recommended but not required**:  [Install Business performance analytics](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-analytics/install-bpa)
