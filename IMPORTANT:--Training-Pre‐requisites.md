@@ -7,6 +7,8 @@ In order to fully participate in the Business performance planning Partner Enabl
 
 **IMPORTANT POWER BI SETTINGS**
 
+You **MUST** have single sign on turned on in the Power BI tenant.  You will not be able to work with the BPP visuals without this setting.  https://learn.microsoft.com/en-us/fabric/admin/organizational-visuals#appsource-custom-visuals-sso
+
 
 Additional details:
 Partners have the option of utilizing a Partner Tier 2 sandbox environment OR they may utilize a Fabric** trial license with Power BI.  **Using a Partner Tier 2 sandbox environment is encouraged for this training**, as we will walk through moving data from Finance to BPP via dataflows.
