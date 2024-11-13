@@ -11,7 +11,7 @@ You **MUST** have single sign on turned on in the Power BI tenant.  You will not
 
 You **MUST** have the setting 'Add and use certified visuals only' turned OFF.  https://learn.microsoft.com/en-us/fabric/admin/organizational-visuals#certified-power-bi-visuals
 
-**you may not have access to change the settings above, so you will need connect with your internal IT team AHEAD of the training to ensure these settings are applied**
+**You may not have access to change the settings above, so you will need connect with your internal IT team AHEAD of the training to ensure these settings are applied**
 
 
 Additional details:
