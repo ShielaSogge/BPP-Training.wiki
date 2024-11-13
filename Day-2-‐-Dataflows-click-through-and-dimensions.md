@@ -1,0 +1,8 @@
+1. Create the dimensions from the attached spreadsheet:
+2. Account, Business Unit, Scenario, Currency, Department, Year, Month, Company
+3. Create the ContosoFinancial cube (or you can name it something different)
+4.  Follow the steps in the Pptx
+
+ 
+[3 - Dimensions.xlsx](https://github.com/user-attachments/files/17734382/3.-.Dimensions.xlsx)
+[Dataflows click through training.pptx](https://github.com/user-attachments/files/17734383/Dataflows.click.through.training.pptx)
