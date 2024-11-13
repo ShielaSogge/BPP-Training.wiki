@@ -11,6 +11,8 @@ You **MUST** have single sign on turned on in the Power BI tenant.  You will not
 
 You **MUST** have the setting 'Add and use certified visuals only' turned OFF.  https://learn.microsoft.com/en-us/fabric/admin/organizational-visuals#certified-power-bi-visuals
 
+**you may not have access to change the settings above, so you will need connect with your internal IT team AHEAD of the training to ensure these settings are applied**
+
 
 Additional details:
 Partners have the option of utilizing a Partner Tier 2 sandbox environment OR they may utilize a Fabric** trial license with Power BI.  **Using a Partner Tier 2 sandbox environment is highly recommended for this training**, as we will walk through moving data from Finance to BPP via dataflows.  
