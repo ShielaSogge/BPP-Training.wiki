@@ -11,7 +11,7 @@ You **MUST** have single sign on turned on in the Power BI tenant.  You will not
 
 
 Additional details:
-Partners have the option of utilizing a Partner Tier 2 sandbox environment OR they may utilize a Fabric** trial license with Power BI.  **Using a Partner Tier 2 sandbox environment is encouraged for this training**, as we will walk through moving data from Finance to BPP via dataflows.
+Partners have the option of utilizing a Partner Tier 2 sandbox environment OR they may utilize a Fabric** trial license with Power BI.  **Using a Partner Tier 2 sandbox environment is highly recommended for this training**, as we will walk through moving data from Finance to BPP via dataflows.  
 
 **The Finance premium license** is part of the Partner Tier 2 sandbox environment.  You will need to assign the premium license to the user in the Microsoft 365 Admin Center
 
