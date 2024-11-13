@@ -5,6 +5,9 @@ In order to fully participate in the Business performance planning Partner Enabl
 - [Install Power BI desktop](https://www.microsoft.com/en-us/download/details.aspx?id=58494&msockid=377edd4640626e3813bdcc53411d6f96)
 - [Install Business performance analytics](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-analytics/install-bpa)  **not required, but recommended
 
+**IMPORTANT POWER BI SETTINGS**
+
+
 Additional details:
 Partners have the option of utilizing a Partner Tier 2 sandbox environment OR they may utilize a Fabric** trial license with Power BI.  **Using a Partner Tier 2 sandbox environment is encouraged for this training**, as we will walk through moving data from Finance to BPP via dataflows.
 
