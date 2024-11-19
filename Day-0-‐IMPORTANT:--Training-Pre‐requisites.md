@@ -1,3 +1,7 @@
+redirect_from:
+  - /ShielaSogge/BPP-Training/wiki/Training-Pre%E2%80%90requisites
+
+
 In order to fully participate in the Business performance planning Partner Enablement workshop, the following steps must be completed.
 
 - [Install Business performance planning](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/bpp-app-install#install-the-app)
