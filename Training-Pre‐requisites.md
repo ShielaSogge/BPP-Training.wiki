@@ -21,9 +21,10 @@ You MUST have the setting 'Add and use certified visuals only' turned OFF. https
 
 You may not have access to change the settings above, so you will need connect with your internal IT team AHEAD of the training to ensure these settings are applied
 
-Additional details: Partners have the option of utilizing a Partner Tier 2 sandbox environment OR they may utilize a Fabric** trial license with Power BI. Using a Partner Tier 2 sandbox environment is highly recommended for this training, as we will walk through moving data from Finance to BPP via dataflows.
 
-The Finance premium license is part of the Partner Tier 2 sandbox environment. You will need to assign the premium license to the user in the Microsoft 365 Admin Center
+**The Finance premium license is part of the Partner Tier 2 sandbox environment. You will need to assign the premium license to the user in the Microsoft 365 Admin Center**
+
+Additional details: Partners have the option of utilizing a Partner Tier 2 sandbox environment OR they may utilize a Fabric** trial license with Power BI. Using a Partner Tier 2 sandbox environment is highly recommended for this training, as we will walk through moving data from Finance to BPP via dataflows.
 
 **Note: A fabric trial license is only good for 5 weeks, so please consider the timing of the training class when signing up for the trial. A Power BI trial instance can be used but a Power BI Pro license is preferred.
 
