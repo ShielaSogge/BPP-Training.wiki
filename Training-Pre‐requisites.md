@@ -21,6 +21,7 @@ You MUST have the setting 'Add and use certified visuals only' turned OFF. https
 
 You may not have access to change the settings above, so you will need connect with your internal IT team AHEAD of the training to ensure these settings are applied
 
+***
 
 **The Finance premium license is part of the Partner Tier 2 sandbox environment. You will need to assign the premium license to the user in the Microsoft 365 Admin Center**
 
