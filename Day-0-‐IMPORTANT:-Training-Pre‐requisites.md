@@ -8,6 +8,8 @@ In order to fully participate in the Business performance planning Partner Enabl
 
 
 **To update to the latest version:  https://github.com/ShielaSogge/BPP-Training/wiki/Day-0:--How-to-check-and-update-BPP-version
+
+
 **IMPORTANT POWER BI SETTINGS**
 
 You **MUST** have single sign on turned on in the Power BI tenant.  You will not be able to work with the BPP visuals without this setting.  https://learn.microsoft.com/en-us/fabric/admin/organizational-visuals#appsource-custom-visuals-sso
