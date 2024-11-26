@@ -8,7 +8,7 @@ In order to fully participate in the Business performance planning Partner Enabl
 
 [Install Business performance analytics](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-analytics/install-bpa) **not required, but recommended
 
-**To update to the latest version**:  https://github.com/ShielaSogge/BPP-Training/wiki/Day-0:--How-to-check-and-update-BPP-version
+**Instructions to update to the latest BPP version**:  https://github.com/ShielaSogge/BPP-Training/wiki/Day-0:--How-to-check-and-update-BPP-version
 
 
 **IMPORTANT POWER BI SETTINGS**
