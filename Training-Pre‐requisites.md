@@ -1,6 +1,6 @@
 In order to fully participate in the Business performance planning Partner Enablement workshop, the following steps must be completed.
 
-[Install Business performance planning](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/bpp-app-install#install-the-app)
+[Install Business performance planning](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/bpp-app-install#install-the-app) - PLEASE UPDATE TO THE LATEST VERSION
 
 [Install Business performance planning Excel Add-in](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/install-excel-add)
 
