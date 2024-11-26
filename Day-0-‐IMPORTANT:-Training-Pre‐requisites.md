@@ -1,11 +1,13 @@
 
 In order to fully participate in the Business performance planning Partner Enablement workshop, the following steps must be completed.
 
-- [Install Business performance planning](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/bpp-app-install#install-the-app)  - Please UPDATE TO THE LATEST VERSION
+- [Install Business performance planning](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/bpp-app-install#install-the-app)  - PLEASE UPDATE TO THE LATEST VERSION
 - [Install Business performance planning Excel Add-in](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-planning/install-excel-add)
 - [Install Power BI desktop](https://www.microsoft.com/en-us/download/details.aspx?id=58494&msockid=377edd4640626e3813bdcc53411d6f96)
 - [Install Business performance analytics](https://learn.microsoft.com/en-us/dynamics365/finance/business-performance-analytics/install-bpa)  **not required, but recommended
 
+
+**To update to the latest version:  https://github.com/ShielaSogge/BPP-Training/wiki/Day-0:--How-to-check-and-update-BPP-version
 **IMPORTANT POWER BI SETTINGS**
 
 You **MUST** have single sign on turned on in the Power BI tenant.  You will not be able to work with the BPP visuals without this setting.  https://learn.microsoft.com/en-us/fabric/admin/organizational-visuals#appsource-custom-visuals-sso
