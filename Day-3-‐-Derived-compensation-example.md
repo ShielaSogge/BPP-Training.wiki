@@ -9,6 +9,5 @@
 
 [Derived comp dimensions.xlsx](https://github.com/user-attachments/files/17746267/derived.comp.dimensions.xlsx)
 
-[Employee data.xlsx](https://github.com/user-attachments/files/17746268/Employee.data.xlsx)
-
-[Derived compensation.pptx](https://github.com/user-attachments/files/17746326/Derived.compensation.pptx)
+[Derived.compensation.pptx](https://github.com/user-attachments/files/18202546/Derived.compensation.pptx)
+[5 - ContosoHRSalaryOnly.xlsx](https://github.com/user-attachments/files/18202556/5.-.ContosoHRSalaryOnly.xlsx)
